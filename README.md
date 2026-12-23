@@ -11,12 +11,4 @@ An AI-powered platform that helps communities report waste, manage cleanups, and
 - **AI Integration:** Google Gemini API
 - **Deployment:** Vercel, Render
 
-## Key Features
-
-- Smart Waste Reporting and Complaint Tracking
-- AI-Based Waste Detection
-- Admin Dashboard & Report Management
-- Volunteer Management & Recycling Hub
-- Environmental Impact Analytics
-
 ## Setup - Coming Soon
